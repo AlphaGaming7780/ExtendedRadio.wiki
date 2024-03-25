@@ -59,7 +59,7 @@ As you can see, I already add my `icon.svg` inside the folder of my radio.
 
 So the path of my icon is : `coui://extendedradio/CustomRadio/MyNetwork/MyRadio/icon.svg`.
 
-## Icon for Radio Mod
+<!-- ## Icon for Radio Mod
 
 To make your mod able to use the icon, you need to support `coui`, for that just add this code in your Patches file :
 ```c#
@@ -115,4 +115,4 @@ MyRadioMod
 
 The path for the icon of my network named `MyNetwork`, is `coui://myradiomod/MyNetwork/icon.svg`.
 
-And the path for the icon of `MyRadio` is `coui://myradiomod/MyNetwork/MyRadio/icon.svg`
+And the path for the icon of `MyRadio` is `coui://myradiomod/MyNetwork/MyRadio/icon.svg` -->
