@@ -11,7 +11,7 @@ Here is the step to create a RadioMod :
     <details>
     <summary>Image</summary>
 
-    ![Create a new Project](image.png)
+    ![Create a new Project](Images/RadioMod/image.png)
     </details>
 
 3. Search the `Cities: Skylines II` mod template, select it and click on `Next`.
