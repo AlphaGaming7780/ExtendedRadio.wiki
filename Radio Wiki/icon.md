@@ -9,11 +9,11 @@ You've come to the right place.
 
 What kind of custom radio do you use?
 
-[I'm using a Personnal Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon#icon-for-personal-radio)
+<!-- [I'm using a Personnal Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon#icon-for-personal-radio)
 
-[I'm using a Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon#icon-for-radio-mod)
+[I'm using a Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon#icon-for-radio-mod) -->
 
-## Icon for Personal Radio
+## Icon for Radio
 
 ### For Network
 
