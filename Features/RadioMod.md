@@ -18,21 +18,21 @@ Here is the step to create a RadioMod :
     <details>
     <summary>Image</summary>
 
-    ![Mod Template](image-1.png)
+    ![Mod Template](Images/RadioMod/image-1.png)
     </details>
 
 4. Setup your project.
     <details>
     <summary>Image</summary>
 
-    ![Config Mod](image-2.png)
+    ![Config Mod](Images/RadioMod/image-2.png)
     </details>
 
 5. Setup more your project, you can already edit the desciption of your mod, you can also edit it later.
     <details>
     <summary>Image</summary>
 
-    ![More config](image-3.png)
+    ![More config](Images/RadioMod/image-3.png)
     </details>
 
 6. Now you need to add ExtendedRadio as dependency to your project.
@@ -41,14 +41,14 @@ Here is the step to create a RadioMod :
     <details>
     <summary>Image</summary>
 
-    ![Dependency 1](image-4.png)
+    ![Dependency 1](Images/RadioMod/image-4.png)
     </details>
 
     Once you double click on it you should see that pop (see the image)
     <details>
     <summary>Image</summary>
 
-    ![CODE](image-5.png)
+    ![CODE](Images/RadioMod/image-5.png)
     </details>
     
 
@@ -65,8 +65,8 @@ Here is the step to create a RadioMod :
     <details>
     <summary>Image</summary>
 
-    ![Dependency](image-6.png)
-    ![Yep It's in it](image-7.png)
+    ![Dependency](Images/RadioMod/image-6.png)
+    ![Yep It's in it](Images/RadioMod/image-7.png)
     </details>
 
 7. Since wa are in this file we are going to add the code needed to send your radio to PDX mod.
@@ -83,7 +83,7 @@ Here is the step to create a RadioMod :
     <details>
     <summary>and it should now look like this.</summary>
 
-    ![Copy CustomRadios Files](image-8.png)
+    ![Copy CustomRadios Files](Images/RadioMod/image-8.png)
     </details>
 
 8. Now that you have ExtendedRadio as dependency we can create create the radio mod.
@@ -106,14 +106,14 @@ Here is the step to create a RadioMod :
     <details>
     <summary>The content of the file should look like this.</summary>
 
-    ![RadioMod](image-9.png)
+    ![RadioMod](Images/RadioMod/image-9.png)
     </details>
 
 9. Now let's add the custom radio to the mod. For that you need to move your `CustomRadios` folder in the project folder.
     <details>
     <summary>Like this</summary>
 
-    ![CustomRadios folder](image-10.png)  
+    ![CustomRadios folder](Images/RadioMod/image-10.png)  
     </details>
 
 10. Let's Build our mod now.
@@ -121,7 +121,7 @@ Here is the step to create a RadioMod :
     <details>
     <summary>To do that right click on the project file and click on Build.</summary>
 
-    ![CustomRadios folder](image-4.png)  
+    ![CustomRadios folder](Images/RadioMod/image-4.png)  
     </details>
 
 11. You can start the game and see listen to your radio.
