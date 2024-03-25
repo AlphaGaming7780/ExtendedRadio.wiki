@@ -12,10 +12,11 @@
         * [Create The Program](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-the-program)
         * [Create The Segment](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-the-segment)
         * [Add Audio Files](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#audioasset-add-audio-files)
-    * [Radio mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod)
+    <!-- * [Radio mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#radio-mod) -->
     * [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy)
 
 * [Radio Add-ons](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/RadioAddons)
+* [Radio Mod](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/RadioMod#radio-mod)
 
 * [API](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API)
     * [Event](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/API#event)
