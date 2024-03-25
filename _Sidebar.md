@@ -5,8 +5,8 @@
 
 * [Custom Radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio)
     * [How to create a personalized/custom radio ?](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#how-to-create-a-personalizedcustom-radio-)
-    * [Create a radio before 0.3.0](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-before-030)
-    * [Create a radio after 0.3.0](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-after-030)
+    <!-- * [Create a radio before 0.3.0](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-before-030) -->
+    * [Create a custom radio](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-custom-radio)
         * [Create a Radio Network](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-network)
         * [Create a Radio Channel](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-a-radio-channel)
         * [Create The Program](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#create-the-program)
