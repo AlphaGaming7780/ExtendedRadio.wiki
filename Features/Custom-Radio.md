@@ -9,9 +9,9 @@
 > During the process of creating a custom radio, I recomend you to have this section of the wiki next to you : [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy).  
 <!-- And if you need example of custom radio, just download radio mod from Thunderstore, like the ones made by [CityRat](https://thunderstore.io/c/cities-skylines-ii/p/CityRat/) -->
 
-First you need to [find the folder `ExtendedRadio` in the ModsData folder](https://cs2.paradoxwikis.com/Naming_Folder_And_Files#Storing_generic_data)
+First you need to [find the folder `ExtendedRadio` in the ModsData folder](https://cs2.paradoxwikis.com/Naming_Folder_And_Files#Storing_generic_data), In this folder, if the folder `CustomRadio` doesn't exist, create it.
+
 <!--https://github.com/AlphaGaming7780/ExtendedRadio/wiki/locate#how-to-find-the-folder-ExtendedRadio-in-the-ModsData-folder -->
-, In this folder, if the folder `CustomRadio` doesn't exist, create it.
 
 Once you found or create the `CustomRadios` folder you can start creating your radio.
 <!-- To create a custom radio there is two ways :
