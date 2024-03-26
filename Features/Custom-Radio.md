@@ -7,9 +7,10 @@
 
 > [!NOTE]  
 > During the process of creating a custom radio, I recomend you to have this section of the wiki next to you : [Files hierarchy](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/Custom-Radio#files-hierarchy).  
-And if you need example of custom radio, just download radio mod from Thunderstore, like the ones made by [CityRat](https://thunderstore.io/c/cities-skylines-ii/p/CityRat/)
+<!-- And if you need example of custom radio, just download radio mod from Thunderstore, like the ones made by [CityRat](https://thunderstore.io/c/cities-skylines-ii/p/CityRat/) -->
 
-First you need to [find the folder `ExtendedRadio` in the ModsData folder](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/locate#how-to-find-the-folder-ExtendedRadio-in-the-ModsData-folder)
+First you need to [find the folder `ExtendedRadio` in the ModsData folder](https://cs2.paradoxwikis.com/Naming_Folder_And_Files#Storing_generic_data)
+<!--https://github.com/AlphaGaming7780/ExtendedRadio/wiki/locate#how-to-find-the-folder-ExtendedRadio-in-the-ModsData-folder -->
 , In this folder, if the folder `CustomRadio` doesn't exist, create it.
 
 Once you found or create the `CustomRadios` folder you can start creating your radio.
@@ -158,7 +159,7 @@ To add audio file, you can follow these steps:
 5. Done.
 
 # Files hierarchy
-
+<!-- 
 <details>
 <summary>Before 0.3.0</summary>
 
@@ -201,7 +202,7 @@ CustomRadios
 </details>
 
 <details>
-<summary>After 0.3.0</summary>
+<summary>After 0.3.0</summary> -->
 
 ```
 CustomRadios
@@ -251,7 +252,7 @@ CustomRadios
                         audio2.json (OPTIONAL)
 ```
 
-</details>
+<!-- </details> -->
 
 > [!NOTE]  
 > This image is maybe outdated.

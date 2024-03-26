@@ -1,6 +1,10 @@
 # How to find the folder `ExtendedRadio` in the ModsData folder
 
-How to find the folder `ExtendedRadio_mods`, The position of this folder may vary depending on whether you are using Thunderstore Mod Manager (TMM) or not.
+How to find the folder `ExtendedRadio`, The position of this folder may vary depending on whether you are using Thunderstore Mod Manager (TMM) or not.
+
+You need to a
+
+
 
 <details>
 <summary>I use TMM</summary>
