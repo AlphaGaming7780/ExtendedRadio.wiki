@@ -254,10 +254,10 @@ CustomRadios
 
 <!-- </details> -->
 
-> [!NOTE]  
+<!-- > [!NOTE]  
 > This image is maybe outdated.
 
-<img src="Images/FS for NRPP.jpg" width="1024">
+<img src="Images/FS for NRPP.jpg" width="1024">  -->
 
 _Made by CityRat_
 
