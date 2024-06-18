@@ -89,7 +89,7 @@ The segment is an essential compoent of the radio, he store all the Audio Asset 
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
 | type | String | NULL | The possible type are : `Playlist`, `Talkshow`, `PSA`, `Weather`, `News`, `Commercial` and `Emergency`.|
-| tags | String[] | NULL | Tags are used to filter the audio files when the game tries to load this segment. The game will take all audio file that have the matching tags from the game database, ExtendedRadio already set up the tags for this to work, but you can add more tag if needed. DO NOT TOUCH IF YOU DON'T KNOW HOW IT WORKS. |
+| tags | String[] | NULL | Tags are used to filter the audio files when the game tries to load this segment. The game will take all the audio files that have the matching tags from the game database, ExtendedRadio already set up the tags for this to work, but you can add more tag if needed. DO NOT TOUCH IF YOU DON'T KNOW HOW IT WORKS. |
 | clipsCap | String | NULL | The clipscap it's the amount of AudioAsset to loads when the game want plays this segment. When the game wants to load, this segment is going to randomly take the clipsCap amount of AudioAsset from all. BE SURE THIS NUMBER IS LOWER OR EQUAL TO YOUR AMOUNT OF AUDIO FILE. |
 
 ## AudioAsset
