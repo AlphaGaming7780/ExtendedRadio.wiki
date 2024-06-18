@@ -113,7 +113,8 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
     "loopStart": -1,
     "loopEnd": -1,
     "alternativeStart": -1,
-    "fadeoutTime": 1
+    "fadeoutTime": 1,
+    "tags": []
 }
 ```
 ### The properties
