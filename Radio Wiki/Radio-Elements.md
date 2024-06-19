@@ -120,7 +120,7 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 | Title | `String` | `Playlist` | NULL | The Title of this song. |
 | Album | `String` | `Playlist` | NULL | The Album of this song. |
 | Artist | `String` | `Playlist` | NULL | The name of the Artist of this song. |
-| Type | `String`| ALL | `NULL` | ExtendedRadio manage this field for you already. Put `Music` if you want to see the title and artist of the song in the UI, put anything else to hide the title and the artist in the UI. |
+| Type | `String`| ALL | NULL | ExtendedRadio manage this field for you already. Put `Music` if you want to see the title and artist of the song in the UI, put anything else to hide the title and the artist in the UI. |
 | Brand | `String`| `Commercial` | NULL |  |
 | RadioStation | `String`| ALL | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |
 | RadioChannel | `String`| ALL | NULL | The RadioChannel where this AudioAsset play. |
