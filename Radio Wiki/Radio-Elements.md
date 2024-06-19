@@ -122,17 +122,16 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 | Artist | `String` | `Playlist` | NULL | The name of the Artist of this song. |
 | Type | `String`| ALL | NULL | ExtendedRadio manage this field for you already. Put `Music` if you want to see the title and artist of the song in the UI, put anything else to hide the title and the artist in the UI. |
 | Brand | `String`| `Commercial` | NULL |  |
-<!--| RadioStation | `String`| ALL | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |-->
-| RadioChannel | `String`| ALL | NULL | The RadioChannel where this AudioAsset play. |
 | PSAType | `String`| `PSA` | NULL | Possible value : `Low Electricity Radio Event`, `Low Water Radio Event`, `Traffic Accident Radio Event`, `City Promotion Policy Radio Event`, `Energy Consumption Awareness Policy Radio Event`, `Recycling Policy Radio Event`, `Smog Warning Radio Event`. |
 | AlertType | `String`| `Emergency` | NULL | Possible value : `Contaminated Drinking Water Radio Event`, `Forest Fire Radio Event`, `Hail Radio Event`, `Tornado Radio Event`. |
 | NewsType | `String`| `News` | NULL | Possible value : `Crime Rate High Radio Event`, `Commerce On The Rise Radio Event`, `Commerce Struggling Radio Event`, `Industry On The Rise Radio Event`, `Industry Struggling Radio Event`, `Traffic Accident Educational Message Radio Event`, `Traffic Accident Radio News Event`, `Birth Rate Down Radio Event`, `Death Rate Down Radio Event`, `Death Rate Up Radio Event`, `High Unemployment Radio Event`, `Tourism Decreased Radio Event`, `Tourism On the Rise Radio Event`, `Aurora Borealis Radio Event`, `City Service Trade Export Radio Event`, `City Service Trade Import Radio Event`, `High Residential Demand Radio Event`, `Noise Pollution Radio Event`, `Stinky City Radio Event`, `Traffic Slow Radio Event`. |
 | WeatherType | `String`| `Weather` | NULL | Possible value : `Weather Report Clear`, `Weather Report Cloudy`, `Weather Report Rainy`, `Weather Report Stormy`, `Weather Report Sunny`, `Weather Report Cold`, `Weather Report Freezing`, `Weather Report Hot`. |
-| loopStart | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |
-| loopEnd | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |
-| alternativeStart | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |
-| fadeoutTime | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |
-
+<!--| loopStart | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |-->
+<!--| loopEnd | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |-->
+<!--| alternativeStart | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |-->
+<!--| fadeoutTime | `Int` | | -1 | NOT SUPPORTED BY THE MOD ANY MORE, if you want to touch these value DM me on Discord. |-->
+<!--| RadioStation | `String`| ALL | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |-->
+<!--| RadioChannel | `String`| ALL | NULL | The RadioChannel where this AudioAsset play. |-->
 
 # RadioAddons
 
