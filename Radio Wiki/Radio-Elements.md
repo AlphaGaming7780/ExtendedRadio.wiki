@@ -102,18 +102,12 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
     "Title": null,
     "Album": null,
     "Artist": null,
-    "Type": null,
+    "Type": null, //<- Do not touch, if you want more info DM me on discord.
     "Brand": null,
-    "RadioStation": null,
-    "RadioChannel": null,
     "PSAType": null,
     "AlertType": null,
     "NewsType": null,
     "WeatherType": null,
-    "loopStart": -1,
-    "loopEnd": -1,
-    "alternativeStart": -1,
-    "fadeoutTime": 1,
     "tags": []
 }
 ```
