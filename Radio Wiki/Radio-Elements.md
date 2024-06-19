@@ -122,7 +122,7 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
 | Artist | `String` | `Playlist` | NULL | The name of the Artist of this song. |
 | Type | `String`| ALL | NULL | ExtendedRadio manage this field for you already. Put `Music` if you want to see the title and artist of the song in the UI, put anything else to hide the title and the artist in the UI. |
 | Brand | `String`| `Commercial` | NULL |  |
-| RadioStation | `String`| ALL | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |
+<!--| RadioStation | `String`| ALL | NULL | The RadioStation/RadioNetwork where this AudioAsset play. |-->
 | RadioChannel | `String`| ALL | NULL | The RadioChannel where this AudioAsset play. |
 | PSAType | `String`| `PSA` | NULL | Possible value : `Low Electricity Radio Event`, `Low Water Radio Event`, `Traffic Accident Radio Event`, `City Promotion Policy Radio Event`, `Energy Consumption Awareness Policy Radio Event`, `Recycling Policy Radio Event`, `Smog Warning Radio Event`. |
 | AlertType | `String`| `Emergency` | NULL | Possible value : `Contaminated Drinking Water Radio Event`, `Forest Fire Radio Event`, `Hail Radio Event`, `Tornado Radio Event`. |
