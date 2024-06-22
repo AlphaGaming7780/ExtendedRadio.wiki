@@ -8,8 +8,9 @@ The Radio Network can be see has a countainer for radio, In game, it is the two 
 ```json
 {
     "name": "The name of your Network",
+    "nameId": null,
     "description": "A custom Network",
-    "descriptionId": "A custom Network",
+    "descriptionId": null,
     "icon": "coui://extendedradio/resources/DefaultIcon.svg",
     "allowAds": true
 }
