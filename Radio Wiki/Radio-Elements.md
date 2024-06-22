@@ -18,9 +18,10 @@ The Radio Network can be see has a countainer for radio, In game, it is the two 
 ### The properties
 | Key | Value Type | Default Value | Description |
 | -   | -          | -             | -           |
-| name|     String | NULL | The name of the Network. |
-| description | String | NULL | The description of the network |
-| descriptionId | String | NULL | The description of the network |
+| name | String | NULL | The name of the Network. Show if you don't use translation, alos the ID of the network. |
+| nameId | String | NULL |  The ID for the translation string, if you don't use translation don't change this value. |
+| description | String | NULL | The description of the network, Show if you don't use translation. |
+| descriptionId | String | NULL | The ID for the translation string, if you don't use translation don't change this value. |
 | icon | String | NULL | The path to the icon, [More Information](https://github.com/AlphaGaming7780/ExtendedRadio/wiki/icon) |
 | allowAds | Bool | NULL |  |
 
