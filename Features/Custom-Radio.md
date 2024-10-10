@@ -42,7 +42,7 @@ Here's a summary of how to create a custom radio:
 ## Create a Radio Network
 
 Here are all the steps to create a custom radio network :
-1. In your CustomRadios folder, you can create a new folder, is name is going to be the Network name.
+1. In your CustomRadios folder, you can create a new folder. Its name will be the network name if there isn’t a JSON file; otherwise, the name specified in the JSON file will be used.
 2) (OPTIONAL) Create a file named `RadioNetwork.json`, be sur the extension of the file is .json, not .txt or whatever.  
     2.1. Inside this `RadioNetwork.json` copy/past this :
     ```json
