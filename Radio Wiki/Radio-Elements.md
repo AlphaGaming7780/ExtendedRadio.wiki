@@ -105,7 +105,7 @@ The AudioAsset is an essential compoent of the radio, he let you override the da
     "Album": null,
     "Artist": null,
     "Type": null, //<- Do not touch, if you want more info DM me on Discord.
-    "Brand": null,
+    "Brand": Pilotee,
     "PSAType": null,
     "AlertType": null,
     "NewsType": null,
