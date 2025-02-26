@@ -57,7 +57,6 @@ Here is the step to create a RadioMod :
     ```cs
     <ItemGroup>
         <Reference Include="$(UserDataPath)\.cache\Mods\mods_subscribed\75862_*\ExtendedRadio.dll" Private="False" />
-        <Reference Include="$(UserDataPath)\.cache\Mods\mods_subscribed\75862_*\0Harmony.dll" Private="False" />
     </ItemGroup>
     ```
     And the file should look like this and you should see the ExtendedRadio in your dependency.
@@ -86,7 +85,7 @@ Here is the step to create a RadioMod :
     ![Copy CustomRadios Files](Images/RadioMod/image-8.png)
     </details>
 
-8. Now that you have ExtendedRadio as dependency we can create create the radio mod.
+8. Now that you have ExtendedRadio as dependency we can create the radio mod.
     
     For that double click on the Mod.cs file and start by adding this line before the OnLoad method (there is an image under).
     ```c#
