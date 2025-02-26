@@ -1,8 +1,5 @@
 Welcome to the ExtendedRadio wiki!
 
-> [!IMPORTANT]
-> This wiki is made for the 1.3.0 version. (Not released yet)
-
 > [!WARNING]  
 > This mod is still in development, so this wiki is maybe out of date, if you have any issue join the discord in the [Community Section](https://github.com/AlphaGaming7780/ExtendedRadio?tab=readme-ov-file#community) and ping me (triton_supreme).
 
